@@ -1,7 +1,7 @@
 # Representatives of the Open Resin Alliance
 
-The Open Resin Alliance is not a legal entity. That is a problem for a licence:
-a copyright licence has to be granted to *somebody*. This file names that
+The Open Resin Alliance is not a legal entity. That is a problem for a license:
+a copyright license has to be granted to *somebody*. This file names that
 somebody.
 
 `CLA.md` grants contributors' rights to **ORA**, defined as the people in this
@@ -74,7 +74,7 @@ A representative stops being one by:
   pull request that also records it, **or**
 - ceasing to be reachable for a year, if the others record that in the same way.
 
-Removal does not revoke any licence granted under `CLA.md` (section 9.4). The
+Removal does not revoke any license granted under `CLA.md` (section 9.4). The
 remaining and succeeding representatives keep every right granted. A former
 representative has no further role, and no claim on the rights, once their row
 records the end of their term.

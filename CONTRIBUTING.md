@@ -27,9 +27,9 @@ organisation, not one per repository, and you sign it once:
 3. The check turns green. You never sign again, for any ORA repository.
 
 What you are agreeing to is short: **you keep your copyright**, and you grant
-the project a permanent licence, including the right to license the code
-commercially or under another open-source licence, while your contribution stays
-available under the project's current licence. You also
+the project a permanent license, including the right to license the code
+commercially or under another open-source license, while your contribution stays
+available under the project's current license. You also
 certify the Developer Certificate of Origin, so signing is the DCO too.
 
 - If your **employer owns** the work you do, sign the same link and choose the
@@ -50,7 +50,7 @@ Questions about the CLA, or a corporate signature: <github@openresin.org>.
 
 Contributions made **before** you sign are not covered by the CLA. That is fine
 for normal contributions: they are already licensed to the public under the
-project's licence.
+project's license.
 
 ## Pull requests
 

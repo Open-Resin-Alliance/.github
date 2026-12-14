@@ -50,6 +50,6 @@ needs each author's consent: list them with
 `git log --format='%aN' --no-merges | sort -u`.
 
 > I, `<name>`, consent to the Open Resin Alliance licensing my past contributions
-> to `<repository>` under the project's current licence or any other licence. I
+> to `<repository>` under the project's current license or any other license. I
 > keep my copyright; anyone who already received the code keeps the rights they
 > received.

@@ -14,10 +14,10 @@ You sign it once, and it applies to all of them.
 ## In plain words
 
 - **You keep the copyright** in what you write. Nothing is assigned to us.
-- You give us a permanent licence to use your contribution, and to license it on
+- You give us a permanent license to use your contribution, and to license it on
   other terms — including commercial ones — while it stays available under the
-  project's current licence. We cannot take your code out of the commons.
-- ORA is not yet a legal entity. The licence is granted to the project's
+  project's current license. We cannot take your code out of the commons.
+- ORA is not yet a legal entity. The license is granted to the project's
   representatives — the people named in
   [`REPRESENTATIVES.md`](REPRESENTATIVES.md) — who hold it for the project and
   pass it to a legal entity if one is formed.
@@ -56,33 +56,33 @@ Contribution does not include material You conspicuously mark in writing as
 individual signing through the assistant, and, where that individual signs on
 behalf of an employer under section 5.5, the employer as well.
 
-## 2. Copyright licence
+## 2. Copyright license
 
 You retain all right, title and interest in Your Contribution, including
 copyright. Nothing in this Agreement assigns or transfers ownership of it.
 
 **2.1** You grant to ORA, and to recipients of software distributed by ORA, a
-perpetual, worldwide, non-exclusive, royalty-free, irrevocable copyright licence
+perpetual, worldwide, non-exclusive, royalty-free, irrevocable copyright license
 to reproduce, prepare derivative works of, publicly display, publicly perform,
 sublicense and distribute Your Contribution and derivative works of it.
 
-**2.2 Right to relicense.** The licence in 2.1 includes the right to license and
+**2.2 Right to relicense.** The license in 2.1 includes the right to license and
 sublicense Your Contribution, and derivative works of it, under the outbound
-licence the relevant Project uses at the time of distribution, **or under any
-other licence terms, including proprietary or commercial terms, provided Your
-Contribution also remains available under the licence the Project used when it
-was submitted.** This lets ORA consolidate repositories under one licence, move to
-a later version of a licence, or offer a commercial licence to a company that
+license the relevant Project uses at the time of distribution, **or under any
+other license terms, including proprietary or commercial terms, provided Your
+Contribution also remains available under the license the Project used when it
+was submitted.** This lets ORA consolidate repositories under one license, move to
+a later version of a license, or offer a commercial license to a company that
 wants to combine the code with closed work, without obtaining consent from every
 past contributor. Nothing in this section takes Your Contribution out of the
-commons: it stays available under that licence whoever licenses it commercially.
+commons: it stays available under that license whoever licenses it commercially.
 
 **2.3** ORA is not obliged to use, merge or distribute any Contribution.
 
-## 3. Patent licence
+## 3. Patent license
 
 **3.1** You grant to ORA and to recipients of software distributed by ORA a
-perpetual, worldwide, non-exclusive, royalty-free, irrevocable patent licence to
+perpetual, worldwide, non-exclusive, royalty-free, irrevocable patent license to
 make, have made, use, offer to sell, sell, import and otherwise transfer Your
 Contribution, limited to those patent claims licensable by You that are
 necessarily infringed by Your Contribution alone or by its combination with the
@@ -90,7 +90,7 @@ Project it was submitted to.
 
 **3.2 Termination.** If You, or an entity You control, bring a patent action
 alleging that a Project or a Contribution within it infringes a patent, the
-patent licence granted in 3.1 for that Project terminates as of the date the
+patent license granted in 3.1 for that Project terminates as of the date the
 action is filed.
 
 ## 4. Moral rights
@@ -104,11 +104,11 @@ provide. Attribution of authorship in the repository history is not affected.
 
 ## 5. You have the right to grant this
 
-**5.1** You represent that You are legally entitled to grant the licences in
+**5.1** You represent that You are legally entitled to grant the licenses in
 this Agreement.
 
 **5.2** You represent that each Contribution is Your original creation. If it
-includes third-party material, You will identify it and its licence or
+includes third-party material, You will identify it and its license or
 restriction in the pull request or commit message, in enough detail for ORA to
 decide whether to accept it.
 
@@ -117,7 +117,7 @@ property You create, You represent that You have permission to make the
 Contribution, or that the employer has waived those rights.
 
 **5.4** You represent that no prior agreement or obligation prevents You from
-granting these licences.
+granting these licenses.
 
 **5.5 Signing for an employer.** If You answer the signing form's employer
 question in the affirmative, You represent that You are authorised to accept
@@ -173,12 +173,12 @@ inaccurate.
 ## 9. Term and assignment
 
 **9.1** This Agreement takes effect when You sign it. It covers Contributions
-You submit after that date. Signing does not change the licence under which the
+You submit after that date. Signing does not change the license under which the
 public already received any earlier Contribution.
 
 **9.2** You may stop it applying to future Contributions by written notice to
-ORA. That does not revoke the licence for Contributions already submitted, and
-does not affect the licence the public already received for them.
+ORA. That does not revoke the license for Contributions already submitted, and
+does not affect the license the public already received for them.
 
 **9.3** You may not assign this Agreement.
 
@@ -186,7 +186,7 @@ does not affect the licence the public already received for them.
 granted to the persons who are representatives at the time of the Contribution
 and to each person who later becomes a representative under
 [`REPRESENTATIVES.md`](REPRESENTATIVES.md). A person who ceases to be a
-representative does not revoke any licence already granted; the remaining and
+representative does not revoke any license already granted; the remaining and
 succeeding representatives may exercise every right granted in this Agreement.
 
 **9.5 Assignment to a legal entity.** ORA may assign this Agreement, in whole,
@@ -199,7 +199,7 @@ until the assignment is recorded in [`REPRESENTATIVES.md`](REPRESENTATIVES.md).
 affirmative when signing, You appoint ORA, acting through its representatives, as
 Your agent for one purpose: submitting notices under 17 U.S.C. §512, or the equivalent in another
 jurisdiction, about content that reproduces Your Contribution without complying
-with the licence. ORA will send You a copy of any notice it submits. This
+with the license. ORA will send You a copy of any notice it submits. This
 appointment does not authorise ORA to bring proceedings in Your name, and You may
 withdraw it at any time by writing to ORA; withdrawal does not affect a notice
 already submitted.
@@ -238,7 +238,7 @@ DCO instead of this Agreement the trailer is the signature for that repository.
 
 ## 13. Trademarks
 
-No trademark or service mark licence is granted. This Agreement does not permit
+No trademark or service mark license is granted. This Agreement does not permit
 You, and does not permit any distributor of a Project, to use the Open Resin
 Alliance name, its logos, or the name of a Project, beyond fair and nominative
 use describing where the code came from.
@@ -256,7 +256,7 @@ I have read the CLA Document and I hereby sign the CLA
 The form asks for your name and email, and whether You are signing for yourself
 or for your employer. Answer the employer question accurately: it is a
 representation under section 5.5, and this project has had to enforce its
-licences before, so a wrong answer is not a harmless one.
+licenses before, so a wrong answer is not a harmless one.
 
 The signature of record is the assistant's: your GitHub account, its numeric
 user id, the time, the answers You gave, and the revision of this document You
