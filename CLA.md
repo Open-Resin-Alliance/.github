@@ -1,6 +1,6 @@
 # Open Resin Alliance Contributor License Agreement
 
-**Version 1.0**
+**Version 1.1**
 
 This Agreement covers contributions to every repository in the
 [Open Resin Alliance](https://github.com/Open-Resin-Alliance) organisation.
