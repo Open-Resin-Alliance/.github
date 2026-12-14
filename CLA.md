@@ -79,15 +79,17 @@ This lets ORA consolidate repositories under one license, or move to a later
 version of a license, without obtaining consent from every past contributor.
 Every license ORA distributes under is open source: nothing in this Agreement
 permits distributing Your Contribution, or a derivative of it, on closed or
-proprietary terms.
+proprietary terms, other than through an additional permission granted under
+section 2.3.
 
-**2.3 Additional permissions.** Nothing in this Agreement prevents ORA from
-granting additional permissions under section 7 of a license, or an equivalent
-exception, that a recipient would otherwise need to use the Project's software
-where a platform's terms conflict with the license — for example distributing it
-through the Apple App Store. An additional permission grants more to recipients
-and takes nothing away: Your Contribution remains available under the license the
-Project used when it was submitted.
+**2.3 Additional permissions.** The license in 2.1 includes the right to license
+and sublicense Your Contribution, and derivative works of it, under the Project's
+license together with additional permissions granted under section 7 of that
+license, or an equivalent exception, that a recipient would otherwise need where a
+platform's terms conflict with it — for example distributing it through the Apple
+App Store. Such a permission gives recipients rights the license does not give
+them; it takes nothing away, and Your Contribution remains available under the
+license the Project used when it was submitted.
 
 **2.4** ORA is not obliged to use, merge or distribute any Contribution.
 
