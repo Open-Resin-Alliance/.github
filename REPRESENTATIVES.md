@@ -62,8 +62,20 @@ for the benefit of the project as described in the undertaking.
 
 The representatives decide by majority, recorded in an issue or pull request in
 this repository. There is no quorum requirement for routine matters. A tie does
-not carry. A decision to assign the granted rights to a legal entity requires the
-agreement of every representative then listed.
+not carry.
+
+Two decisions need more than a majority:
+
+- **Assigning the granted rights to a legal entity** requires the agreement of
+  every representative then listed.
+- **Granting a commercial or proprietary license under section 2.2 of the CLA**
+  also requires every representative, because that is the term contributors are
+  most likely to object to, and a decision taken over one of them would be
+  exercised using their contribution.
+
+Money received for such a license belongs to the project, is used for the
+project, and is recorded in this repository. No representative takes a share of
+it.
 
 ## Leaving, and what happens to the rights
 

@@ -71,11 +71,14 @@ sublicense Your Contribution, and derivative works of it, under the outbound
 license the relevant Project uses at the time of distribution, **or under any
 other license terms, including proprietary or commercial terms, provided Your
 Contribution also remains available under the license the Project used when it
-was submitted.** This lets ORA consolidate repositories under one license, move to
-a later version of a license, or offer a commercial license to a company that
-wants to combine the code with closed work, without obtaining consent from every
-past contributor. Nothing in this section takes Your Contribution out of the
-commons: it stays available under that license whoever licenses it commercially.
+was submitted, and no license granted under this section permits removal of the
+copyright notices that identify You as its author.**
+
+This lets ORA consolidate repositories under one license, move to a later version
+of a license, or offer a commercial license to a company that wants to combine the
+code with closed work, without obtaining consent from every past contributor.
+Nothing in this section takes Your Contribution out of the commons: it stays
+available under that license whoever licenses it commercially.
 
 **2.3** ORA is not obliged to use, merge or distribute any Contribution.
 
@@ -217,7 +220,9 @@ successor entity under section 9.5, may enforce this Agreement.
 This Agreement is governed by the laws of the State of New York, USA,
 excluding its conflict-of-law rules. The state and federal courts located in
 New York County, New York have exclusive jurisdiction, except that either party
-may seek injunctive relief in any court of competent jurisdiction.
+may seek injunctive relief in any court of competent jurisdiction, and except
+where the law of Your country of residence gives You a right to bring a claim
+there that cannot be waived.
 
 ## 12. Electronic signature
 
