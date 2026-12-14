@@ -1,6 +1,6 @@
 # Open Resin Alliance Contributor License Agreement
 
-**Version 1.1**
+**Version 1.2**
 
 This Agreement covers contributions to every repository in the
 [Open Resin Alliance](https://github.com/Open-Resin-Alliance) organisation.
@@ -14,9 +14,10 @@ You sign it once, and it applies to all of them.
 ## In plain words
 
 - **You keep the copyright** in what you write. Nothing is assigned to us.
-- You give us a permanent license to use your contribution, and to license it on
-  other terms — including commercial ones — while it stays available under the
-  project's current license. We cannot take your code out of the commons.
+- You give us a permanent license to use your contribution, and to release the
+  project under the project's current license or another open-source license if we
+  ever need to change it. Every license we use is open source: nothing in this
+  agreement lets us ship your code closed.
 - ORA is not yet a legal entity. The license is granted to the project's
   representatives — the people named in
   [`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md) — who hold it for the project and
@@ -32,10 +33,11 @@ You sign it once, and it applies to all of them.
 **"ORA"** means the Open Resin Alliance, an unincorporated open-source project,
 acting through its representatives. The representatives are the individuals
 listed in [`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md) as having signed the
-undertaking at the time of the Contribution, together with each person who later
-becomes a representative under that document, and any legal entity that succeeds
-to their rights under section 9.5. Each representative may exercise the rights
-granted in this Agreement alone, acting for the benefit of the Project. ORA's
+undertaking at the time of the Contribution, together with any legal entity that
+succeeds to their rights under section 9.5. Each representative may exercise the
+rights granted in this Agreement alone, acting for the benefit of the Project. A
+person appointed a representative later holds those rights only to the extent
+they are assigned to them under section 9.4. ORA's
 fiscal sponsor, Open Source Collective, is not a party to this Agreement and
 holds no rights under it.
 
@@ -69,24 +71,23 @@ sublicense and distribute Your Contribution and derivative works of it.
 **2.2 Right to relicense.** The license in 2.1 includes the right to license and
 sublicense Your Contribution, and derivative works of it, under the outbound
 license the relevant Project uses at the time of distribution, **or under any
-other license terms, including proprietary or commercial terms, provided Your
-Contribution also remains available under the license the Project used when it
-was submitted, and no license granted under this section permits removal of the
-copyright notices that identify You as its author.**
+other license approved by the Open Source Initiative, provided no license granted
+under this section permits removal of the copyright notices that identify You as
+its author.**
 
-This lets ORA consolidate repositories under one license, move to a later version
-of a license, or offer a commercial license to a company that wants to combine the
-code with closed work, without obtaining consent from every past contributor.
-Nothing in this section takes Your Contribution out of the commons: it stays
-available under that license whoever licenses it commercially.
+This lets ORA consolidate repositories under one license, or move to a later
+version of a license, without obtaining consent from every past contributor.
+Every license ORA distributes under is open source: nothing in this Agreement
+permits distributing Your Contribution, or a derivative of it, on closed or
+proprietary terms.
 
-**2.3 Additional permissions.** The rights in 2.2 include granting additional
-permissions under section 7 of a license, or an equivalent exception, that a
-recipient would otherwise need to use the Project's software where a platform's
-terms conflict with the license — for example distributing it through the Apple
-App Store. An additional permission grants more to recipients and takes nothing
-away: Your Contribution remains available under the license the Project used when
-it was submitted.
+**2.3 Additional permissions.** Nothing in this Agreement prevents ORA from
+granting additional permissions under section 7 of a license, or an equivalent
+exception, that a recipient would otherwise need to use the Project's software
+where a platform's terms conflict with the license — for example distributing it
+through the Apple App Store. An additional permission grants more to recipients
+and takes nothing away: Your Contribution remains available under the license the
+Project used when it was submitted.
 
 **2.4** ORA is not obliged to use, merge or distribute any Contribution.
 
@@ -193,12 +194,15 @@ does not affect the license the public already received for them.
 
 **9.3** You may not assign this Agreement.
 
-**9.4 Representative succession.** The rights granted in sections 2 and 3 are
-granted to the persons who are representatives at the time of the Contribution
-and to each person who later becomes a representative under
-[`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md). A person who ceases to be a
-representative does not revoke any license already granted; the remaining and
-succeeding representatives may exercise every right granted in this Agreement.
+**9.4 Representatives, and succession by assignment.** The rights granted in
+sections 2 and 3 are granted to the persons who are representatives at the time of
+the Contribution. A person who becomes a representative later acquires those
+rights only by assignment from the representatives then holding them, recorded in
+[`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md); this Agreement grants
+nothing directly to anyone appointed after the Contribution. A representative who
+leaves assigns what they hold to the remaining representatives, recorded in the
+same file. A person who ceases to be a representative does not revoke any license
+already granted.
 
 **9.5 Assignment to a legal entity.** ORA may assign this Agreement, in whole,
 to a legal entity formed to hold the Projects, without Your consent, provided
@@ -217,20 +221,33 @@ already submitted.
 
 ## 10. General
 
-This Agreement is the entire agreement between You and ORA on this subject,
-and replaces any earlier understanding about contribution licensing. If a
-provision is unenforceable, the rest remains in effect. A failure to enforce a
-provision is not a waiver. ORA, acting through the representatives, and any
-successor entity under section 9.5, may enforce this Agreement.
+**10.1 Entire agreement.** This Agreement is the entire agreement between You and
+ORA on this subject, and replaces any earlier understanding about contribution
+licensing.
+
+**10.2 Severability.** If a provision is held invalid or unenforceable, it is
+changed only as far as necessary to make it enforceable, and the rest of this
+Agreement remains in effect. If it cannot be changed, that provision is severed
+and the rest continues.
+
+**10.3 No waiver.** A failure or delay in enforcing a provision is not a waiver of
+it.
+
+**10.4 Notices.** A notice to ORA under this Agreement — including a withdrawal
+under section 9.6 — is given by the contact address published in
+`CONTRIBUTING.md`, or by an issue in the organisation's `.github` repository.
+
+**10.5 Enforcement.** ORA, acting through the representatives, and any successor
+entity under section 9.5, may enforce this Agreement.
 
 ## 11. Governing law
 
-This Agreement is governed by the laws of the State of New York, USA,
-excluding its conflict-of-law rules. The state and federal courts located in
-New York County, New York have exclusive jurisdiction, except that either party
-may seek injunctive relief in any court of competent jurisdiction, and except
-where the law of Your country of residence gives You a right to bring a claim
-there that cannot be waived.
+This Agreement is governed by the laws of the State of New York, USA, excluding
+its conflict-of-law rules. The state and federal courts located in the State of
+New York have exclusive jurisdiction, except that either party may seek
+injunctive relief in any court of competent jurisdiction, and except where the
+law of Your country of residence gives You a right to bring a claim there that
+cannot be waived.
 
 ## 12. Electronic signature
 

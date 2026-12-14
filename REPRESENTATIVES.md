@@ -17,13 +17,33 @@ signed. Nothing else makes someone a representative: owning the GitHub
 organisation is not an appointment, and neither is being a maintainer.
 
 Appointment is by a decision of the existing representatives, recorded as a pull
-request against this file. The appointment takes effect when the appointee has
-signed the undertaking below and the pull request is merged. If no representative
-remains, the owners of the GitHub organisation may appoint one by the same
-procedure.
+request against this file. It takes effect when the appointee has signed the
+undertaking below, the pull request is merged, and the existing representatives
+have assigned to the appointee the rights they hold under the CLA — recorded in
+the change log with the date. The CLA grants nothing to an appointee directly; a
+new representative holds only what was assigned to them, which is what makes the
+chain visible.
+
+If no representative remains, the owners of the GitHub organisation may appoint
+one by the same procedure, and the appointee takes the rights by operation of the
+assignment recorded here.
 
 Appointment does not require anyone's permission from outside the project, and
 it does not make anyone an employee, officer or agent of any organisation.
+
+### Notice
+
+A change to the register takes effect when it is merged to `main` **and** the
+change log below records it. Every change is announced in an issue in this
+repository, stating who joined or left, when, and why, and is also sent to the
+address the project holds for each contributor it can reach — the signing form
+collects one.
+
+A contributor's grant runs to the people named here when they signed, not to
+whoever holds the register later, so their grantee changes only through a
+recorded assignment. They cannot veto an assignment made afterwards — that is
+what the undertaking and this file are for — but the chain of who holds what
+stays visible, and an assignment cannot broaden the license itself.
 
 ## Register
 
@@ -64,18 +84,12 @@ The representatives decide by majority, recorded in an issue or pull request in
 this repository. There is no quorum requirement for routine matters. A tie does
 not carry.
 
-Two decisions need more than a majority:
+One decision needs more than a majority: **assigning the granted rights to a
+legal entity** requires the agreement of every representative then listed.
 
-- **Assigning the granted rights to a legal entity** requires the agreement of
-  every representative then listed.
-- **Granting a commercial or proprietary license under section 2.2 of the CLA**
-  also requires every representative, because that is the term contributors are
-  most likely to object to, and a decision taken over one of them would be
-  exercised using their contribution.
-
-Money received for such a license belongs to the project, is used for the
-project, and is recorded in this repository. No representative takes a share of
-it.
+Changing a Project's outbound license is a decision of the Project's maintainers
+in the ordinary way, under the licenses the CLA permits — every one of which is
+open source.
 
 Adopting an additional permission or exception under section 2.3 of the CLA is a
 routine decision — a majority. It grants more to recipients and takes nothing
@@ -90,10 +104,11 @@ A representative stops being one by:
   pull request that also records it, **or**
 - ceasing to be reachable for a year, if the others record that in the same way.
 
-Removal does not revoke any license granted under `CLA.md` (section 9.4). The
-remaining and succeeding representatives keep every right granted. A former
-representative has no further role, and no claim on the rights, once their row
-records the end of their term.
+Removal does not revoke any license granted under `CLA.md` (section 9.4), and a
+representative who leaves assigns what they hold to the remaining
+representatives, recorded in the change log. The remaining representatives keep
+every right granted. A former representative has no further role, and no claim on
+the rights, once that assignment is recorded.
 
 ## Forming a legal entity
 
@@ -106,4 +121,4 @@ assignment is complete, and this file says so.
 
 | Date | Change |
 |------|--------|
-| 2026-12-14 | File created. Paul Skapczyk signs; Ada Phillips listed, undertaking pending. Membership is by appointment, no longer by GitHub organisation ownership. |
+| 2026-12-14 | File created. Paul Skapczyk signs and holds the rights granted from this date; Ada Phillips listed, undertaking pending, assignment to be recorded when she signs. Membership is by appointment, no longer by GitHub organisation ownership. |
