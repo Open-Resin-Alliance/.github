@@ -14,6 +14,11 @@ because the Open Resin Alliance is not yet a legal entity.
 
 ## Maintaining
 
+**Current instrument.** Version 1.0 is published at
+<https://gist.github.com/PaulGD03/4fc1421a8b455a71ec62c2b243c47dc8>, revision
+`3ec9d2a2`. It lives on a maintainer's account, so deleting it breaks the check
+for every repository at once.
+
 **Publishing a version.** Edit `CLA.md`, bump the version line, then write the
 Gist the assistant signs against:
 
