@@ -1,0 +1,43 @@
+{
+  "name": {
+    "title": "Full name",
+    "type": "string",
+    "githubKey": "name",
+    "required": true,
+    "description": "Your legal name, as it should appear on the signed record."
+  },
+  "email": {
+    "title": "Email",
+    "type": "string",
+    "required": true,
+    "description": "Used only for CLA correspondence. It is not published."
+  },
+  "category": {
+    "title": "How are you signing?",
+    "type": {
+      "enum": [
+        "For myself.",
+        "For my employer, or the organisation that owns this work."
+      ]
+    },
+    "required": true,
+    "description": "Choosing the employer option is a representation under section 5.5 that you are authorised to accept the CLA for that organisation."
+  },
+  "employer": {
+    "title": "Employer",
+    "type": "string",
+    "required": false,
+    "description": "Name the organisation if you selected the employer option. Leave blank otherwise."
+  },
+  "notices": {
+    "title": "Copyright notices",
+    "type": {
+      "enum": [
+        "Yes — ORA may file copyright notices on my behalf.",
+        "No — do not file notices on my behalf."
+      ]
+    },
+    "required": true,
+    "description": "Covers DMCA or equivalent notices for your contributions, and nothing else: no lawsuits. You can withdraw it at any time (CLA section 9.6)."
+  }
+}

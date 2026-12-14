@@ -1,0 +1,52 @@
+# Reusable workflow. Callers declare the events; this file does the work.
+#
+# Signature records live in Open-Resin-Alliance/.github on main, at
+# signatures/v1/cla.json, written by the bot with the CLA_TOKEN secret.
+#
+# Why the token: a workflow called from repository A runs with A's GITHUB_TOKEN,
+# which cannot write to this repository, so the signature file has to be written
+# with a token scoped to it.
+#
+# Why the SHA pin: the caller declares pull_request_target, which runs with a
+# write token and the base repository's secrets. A moving tag on a third-party
+# action would be arbitrary code execution with those privileges.
+#
+# The job name is the required status check. This action does not create a
+# commit status of its own, so branch protection must require the job
+# "CLAAssistant", not a status context.
+
+name: CLA
+
+on:
+  workflow_call:
+    secrets:
+      CLA_TOKEN:
+        required: true
+
+jobs:
+  CLAAssistant:
+    name: CLAAssistant
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pull-requests: write
+      statuses: write
+      actions: write
+    steps:
+      - name: CLA Assistant
+        if: |
+          github.event_name == 'pull_request_target' ||
+          github.event.comment.body == 'recheck' ||
+          github.event.comment.body == 'I have read the CLA Document and I hereby sign the CLA'
+        uses: contributor-license/cla-action@2e483ec09841118c52af4716e8875eb9832d1dd2 # v1.0.1
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          PERSONAL_ACCESS_TOKEN: ${{ secrets.CLA_TOKEN }}
+        with:
+          path-to-signatures: signatures/v1/cla.json
+          path-to-document: https://github.com/Open-Resin-Alliance/.github/blob/main/CLA.md
+          branch: main
+          remote-organization-name: Open-Resin-Alliance
+          remote-repository-name: .github
+          allowlist: dependabot[bot],renovate[bot],github-actions[bot]
+          lock-pullrequest-aftermerge: true
