@@ -77,6 +77,10 @@ Money received for such a license belongs to the project, is used for the
 project, and is recorded in this repository. No representative takes a share of
 it.
 
+Adopting an additional permission or exception under section 2.3 of the CLA is a
+routine decision — a majority. It grants more to recipients and takes nothing
+away, which is why it does not need unanimity.
+
 ## Leaving, and what happens to the rights
 
 A representative stops being one by:

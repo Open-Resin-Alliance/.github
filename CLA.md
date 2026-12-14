@@ -19,7 +19,7 @@ You sign it once, and it applies to all of them.
   project's current license. We cannot take your code out of the commons.
 - ORA is not yet a legal entity. The license is granted to the project's
   representatives — the people named in
-  [`REPRESENTATIVES.md`](REPRESENTATIVES.md) — who hold it for the project and
+  [`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md) — who hold it for the project and
   pass it to a legal entity if one is formed.
 - You confirm the work is yours to contribute, or that your employer has agreed.
 - You sign once, for the whole organisation, from the link the bot posts on your
@@ -31,7 +31,7 @@ You sign it once, and it applies to all of them.
 
 **"ORA"** means the Open Resin Alliance, an unincorporated open-source project,
 acting through its representatives. The representatives are the individuals
-listed in [`REPRESENTATIVES.md`](REPRESENTATIVES.md) as having signed the
+listed in [`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md) as having signed the
 undertaking at the time of the Contribution, together with each person who later
 becomes a representative under that document, and any legal entity that succeeds
 to their rights under section 9.5. Each representative may exercise the rights
@@ -80,7 +80,15 @@ code with closed work, without obtaining consent from every past contributor.
 Nothing in this section takes Your Contribution out of the commons: it stays
 available under that license whoever licenses it commercially.
 
-**2.3** ORA is not obliged to use, merge or distribute any Contribution.
+**2.3 Additional permissions.** The rights in 2.2 include granting additional
+permissions under section 7 of a license, or an equivalent exception, that a
+recipient would otherwise need to use the Project's software where a platform's
+terms conflict with the license — for example distributing it through the Apple
+App Store. An additional permission grants more to recipients and takes nothing
+away: Your Contribution remains available under the license the Project used when
+it was submitted.
+
+**2.4** ORA is not obliged to use, merge or distribute any Contribution.
 
 ## 3. Patent license
 
@@ -188,7 +196,7 @@ does not affect the license the public already received for them.
 **9.4 Representative succession.** The rights granted in sections 2 and 3 are
 granted to the persons who are representatives at the time of the Contribution
 and to each person who later becomes a representative under
-[`REPRESENTATIVES.md`](REPRESENTATIVES.md). A person who ceases to be a
+[`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md). A person who ceases to be a
 representative does not revoke any license already granted; the remaining and
 succeeding representatives may exercise every right granted in this Agreement.
 
@@ -196,7 +204,7 @@ succeeding representatives may exercise every right granted in this Agreement.
 to a legal entity formed to hold the Projects, without Your consent, provided
 that entity agrees in writing to be bound by these terms. On such an
 assignment the representatives hold the granted rights on trust for that entity
-until the assignment is recorded in [`REPRESENTATIVES.md`](REPRESENTATIVES.md).
+until the assignment is recorded in [`REPRESENTATIVES.md`](https://github.com/Open-Resin-Alliance/.github/blob/main/REPRESENTATIVES.md).
 
 **9.6 Notices on Your behalf.** If You answer the notices question in the
 affirmative when signing, You appoint ORA, acting through its representatives, as
