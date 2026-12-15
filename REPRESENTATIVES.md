@@ -50,7 +50,7 @@ stays visible, and an assignment cannot broaden the license itself.
 | # | Name | GitHub | Appointed | Undertaking signed |
 |---|------|--------|-----------|--------------------|
 | 1 | Paul Skapczyk | `PaulGD03` | 2026-12-14 | Signed 2026-12-14 |
-| 2 | Ada Phillips | `ada-phillips` | 2026-12-14 | ☐ |
+| 2 | Ada Phillips | `ada-phillips` | 2026-12-14 | Signed 2026-12-14 |
 
 A row whose undertaking is unsigned is listed for transparency only, and is not
 a representative for the purposes of `CLA.md`.
@@ -121,4 +121,5 @@ assignment is complete, and this file says so.
 
 | Date | Change |
 |------|--------|
+| 2026-12-14 | Ada Phillips signs and holds the rights granted from this date. |
 | 2026-12-14 | File created. Paul Skapczyk signs and holds the rights granted from this date; Ada Phillips listed, undertaking pending, assignment to be recorded when she signs. Membership is by appointment, no longer by GitHub organisation ownership. |
